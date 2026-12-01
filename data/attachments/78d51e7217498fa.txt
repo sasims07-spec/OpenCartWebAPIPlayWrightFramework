@@ -1,0 +1,7 @@
+{
+  id: 8725907,
+  name: 'UpdateUser49a2dc2a',
+  email: 'updateuser49a2dc2a@example.com',
+  gender: 'male',
+  status: 'inactive'
+}
