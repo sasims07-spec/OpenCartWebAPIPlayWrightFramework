@@ -1,0 +1,74 @@
+Response status: 200
+Response status text: OK
+[
+  {
+    id: 8728275,
+    name: 'Schema Test User afe7fd8b',
+    email: 'testuserafe7fd8b@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8728273,
+    name: 'UpdateUser21043e4a',
+    email: 'updateuser21043e4a@example.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8728272,
+    name: 'Test User New 90b2445c',
+    email: 'testuser90b2445c@example.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8727670,
+    name: 'Test User Updated def7e98c',
+    email: 'testupdated05bca947@example.com',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8727669,
+    name: 'Test User New 34ff6372',
+    email: 'testuser34ff6372@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8727667,
+    name: 'Schema Test User eb0afebb',
+    email: 'testusereb0afebb@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8727665,
+    name: 'UpdateUserd86d71bf',
+    email: 'updateuserd86d71bf@example.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8727664,
+    name: 'Test User New 80452198',
+    email: 'testuser80452198@example.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8726740,
+    name: 'Test User Updated fb90c6fc',
+    email: 'testupdated37e0d22a@example.com',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8726739,
+    name: 'Test User New 63efad2e',
+    email: 'testuser63efad2e@example.com',
+    gender: 'female',
+    status: 'active'
+  }
+]

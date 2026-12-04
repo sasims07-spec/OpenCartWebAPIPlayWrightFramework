@@ -1,0 +1,107 @@
+Response status: APIResponse: 200 OK
+  Date: Fri, 04 Dec 2026 10:42:50 GMT
+  Content-Type: application/json; charset=utf-8
+  Transfer-Encoding: chunked
+  Connection: keep-alive
+  Cache-Control: max-age=0, private, must-revalidate
+  content-security-policy-report-only: default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-3aDHSiONg6lJ59v7gjKBIg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  deprecation: @1793491200
+  etag: W/"e399503667cf75618962b595fbecc25e"
+  feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+  link: <https://www.gorest.co.in/docs/v2>; rel="deprecation"; type="text/html"
+  referrer-policy: strict-origin-when-cross-origin
+  strict-transport-security: max-age=63072000; includeSubDomains
+  vary: Origin
+  x-content-type-options: nosniff
+  x-frame-options: SAMEORIGIN
+  x-links-current: https://gorest.co.in/public/v2/users?page=1
+  x-links-next: https://gorest.co.in/public/v2/users?page=2
+  x-links-previous: 
+  x-pagination-limit: 10
+  x-pagination-page: 1
+  x-pagination-pages: 301
+  x-pagination-total: 3005
+  x-permitted-cross-domain-policies: none
+  x-ratelimit-limit: 300
+  x-ratelimit-remaining: 292
+  x-ratelimit-reset: 1
+  x-xss-protection: 0
+  Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+  cf-cache-status: DYNAMIC
+  Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=AeM3j7NQMy4%2BJTKsBD8Oik3ND4lkTrIXL8DyGrPO6pQSeMEkHefqpXufW5LdOVcrSmbq1xW7FJt7vWMiwrSJp4eStzLlHU%2F0%2BKqGXh%2F6MpqvfO5F3iT1sQtomHkcETY%3D"}]}
+  Content-Encoding: br
+  Server: cloudflare
+  CF-RAY: a64a34e7fff69a25-IAD
+  alt-svc: h3=":443"; ma=86400
+[
+  {
+    id: 8728275,
+    name: 'Schema Test User afe7fd8b',
+    email: 'testuserafe7fd8b@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8728273,
+    name: 'UpdateUser21043e4a',
+    email: 'updateuser21043e4a@example.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8728272,
+    name: 'Test User New 90b2445c',
+    email: 'testuser90b2445c@example.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8727670,
+    name: 'Test User Updated def7e98c',
+    email: 'testupdated05bca947@example.com',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8727669,
+    name: 'Test User New 34ff6372',
+    email: 'testuser34ff6372@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8727667,
+    name: 'Schema Test User eb0afebb',
+    email: 'testusereb0afebb@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8727665,
+    name: 'UpdateUserd86d71bf',
+    email: 'updateuserd86d71bf@example.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8727664,
+    name: 'Test User New 80452198',
+    email: 'testuser80452198@example.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8726740,
+    name: 'Test User Updated fb90c6fc',
+    email: 'testupdated37e0d22a@example.com',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8726739,
+    name: 'Test User New 63efad2e',
+    email: 'testuser63efad2e@example.com',
+    gender: 'female',
+    status: 'active'
+  }
+]
