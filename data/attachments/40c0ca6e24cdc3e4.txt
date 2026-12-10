@@ -1,0 +1,9 @@
+{
+  id: 8731382,
+  name: 'Test User Updated d2ce7756',
+  email: 'testupdated4dd7ba87@example.com',
+  gender: 'female',
+  status: 'inactive'
+}
+Response status: 200
+Response status text: OK
