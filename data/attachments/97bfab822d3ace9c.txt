@@ -1,0 +1,9 @@
+{
+  id: 8738291,
+  name: 'Test User New d787f5d3',
+  email: 'testuserd787f5d3@example.com',
+  gender: 'female',
+  status: 'active'
+}
+Response status: 201
+Response status text: Created

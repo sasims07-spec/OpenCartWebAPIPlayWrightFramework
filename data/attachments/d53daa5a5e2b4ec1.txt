@@ -1,0 +1,74 @@
+Response status: 200
+Response status text: OK
+[
+  {
+    id: 8738288,
+    name: 'Schema Test User afd7e078',
+    email: 'testuserafd7e078@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8738287,
+    name: 'UpdateUser44abab35',
+    email: 'updateuser44abab35@example.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8738286,
+    name: 'Test User New ef6fb11b',
+    email: 'testuseref6fb11b@example.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8738080,
+    name: 'Dhruv Singh',
+    email: 'dhruv_singh_66383@reddy.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8738079,
+    name: 'Ayaan Menon',
+    email: 'ayaan_menon_47841@verma.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8738078,
+    name: 'Mohan Kulkarni',
+    email: 'mohan_kulkarni_52440@kumar.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8738077,
+    name: 'Kamala Singh',
+    email: 'kamala_singh_81412@menon.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8738076,
+    name: 'Tara Patel',
+    email: 'tara_patel_80758@das.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8738075,
+    name: 'Saanvi Mehta',
+    email: 'saanvi_mehta_17537@mishra.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8738074,
+    name: 'Anand Nair',
+    email: 'anand_nair_92901@reddy.example',
+    gender: 'male',
+    status: 'inactive'
+  }
+]
