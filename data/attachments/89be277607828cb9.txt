@@ -1,0 +1,74 @@
+Response status: 200
+Response status text: OK
+[
+  {
+    id: 8740038,
+    name: 'Schema Test User 44978e3c',
+    email: 'testuser44978e3c@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8740035,
+    name: 'UpdateUsera559265d',
+    email: 'updateusera559265d@example.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8740036,
+    name: 'Test User New 1fdc67d8',
+    email: 'testuser1fdc67d8@example.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8740030,
+    name: 'Uma Iyer',
+    email: 'uma_iyer_68958@sharma.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8740029,
+    name: 'Saanvi Banerjee',
+    email: 'saanvi_banerjee_84219@gupta.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8740028,
+    name: 'Vivaan Gupta',
+    email: 'vivaan_gupta_61358@reddy.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8740027,
+    name: 'Aarav Nair',
+    email: 'aarav_nair_69093@iyer.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8740026,
+    name: 'Pooja Iyer',
+    email: 'pooja_iyer_32895@gupta.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8740025,
+    name: 'Vihaan Das',
+    email: 'vihaan_das_22376@kumar.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8740024,
+    name: 'Ishaan Verma',
+    email: 'ishaan_verma_19817@verma.example',
+    gender: 'male',
+    status: 'active'
+  }
+]
