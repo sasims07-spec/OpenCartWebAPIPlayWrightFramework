@@ -1,0 +1,8 @@
+{
+  id: 8745292,
+  name: 'Test User New c2cc4df5',
+  email: 'testuserc2cc4df5@example.com',
+  gender: 'male',
+  status: 'active'
+}
+Created user ID: 8745292
