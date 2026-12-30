@@ -1,0 +1,74 @@
+Response status: 200
+Response status text: OK
+[
+  {
+    id: 8748805,
+    name: 'Test User New 4781f60a',
+    email: 'testuser4781f60a@example.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748804,
+    name: 'Schema Test User 15ae5026',
+    email: 'testuser15ae5026@example.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8748801,
+    name: 'UpdateUser889b0693',
+    email: 'updateuser889b0693@example.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8748802,
+    name: 'Test User New e418970c',
+    email: 'testusere418970c@example.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748784,
+    name: 'Nisha Patel',
+    email: 'nisha_patel_55279@chopra.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8748783,
+    name: 'Ishaan Patel',
+    email: 'ishaan_patel_36299@singh.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748781,
+    name: 'Uma Kumar',
+    email: 'uma_kumar_38836@verma.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8748780,
+    name: 'Arjun Kapoor',
+    email: 'arjun_kapoor_99811@rao.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748779,
+    name: 'Pooja Mehta',
+    email: 'pooja_mehta_45618@reddy.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8748778,
+    name: 'Aadhya Verma',
+    email: 'aadhya_verma_78927@kapoor.example',
+    gender: 'female',
+    status: 'inactive'
+  }
+]
